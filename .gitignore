@@ -1,0 +1,9 @@
+# Carpetas basura de Unity y Visual Studio
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/Logs/
+/UserSettings/
+/.vs/
